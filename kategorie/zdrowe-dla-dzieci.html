@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>KuchenneNotatki.pl - przepisy kulinarne i porady by EWA</title>
+        <meta
+            name="description"
+            content="Zdrowe propozycje dań dla dzieci. Sprawdzone przez mojego 3-letniego syna."
+        />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap"
+            rel="stylesheet"
+        />
+
+        <link
+            rel="stylesheet"
+            href="https://www.w3schools.com/w3css/4/w3.css"
+        />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/icon?family=Material+Icons"
+        />
+
+        <link href="../style.css" rel="stylesheet" />
+        <link rel="icon" href="../img/favicon.ico" type="image/x-icon" />
+    </head>
+
+    <body>
+        <div class="wrapper">
+            <header>
+                <img src="../img/nag/nag2.jpg" class="header-photo" alt="" />
+
+                <div class="contact-menu">
+                    <div class="contact-menu-item">
+                        <a href="../about-me/o-mnie.html"> O MNIE </a>
+                    </div>
+
+                    <div class="contact-menu-item">
+                        <a href="../contact/kontakt.html"> KONTAKT </a>
+                    </div>
+                </div>
+
+                <div class="header-logo-set">
+                    <a href="../index.html">
+                        <img class="ewa-photo" src="../img/ewa.png" alt="" />
+                    </a>
+                    <a href="../index.html">
+                        <img class="logo-photo" src="../img/logo.jpg" alt="" />
+                    </a>
+                </div>
+
+                <nav class="main-menu">
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="zupy.html"> ZUPY </a>
+
+                        <ul>
+                            <li>
+                                <a href="zupy/wywar.html"> WYWAR WARZYWNY </a>
+                            </li>
+
+                            <li>
+                                <a href="zupy/kapusniak.html"> KAPUŚNIAK </a>
+                            </li>
+                            <li>
+                                <a href="zupy/czosnkowa.html">
+                                    KREM CZOSNKOWA
+                                </a>
+                            </li>
+                            <li>
+                                <a href="zupy/dyniowa.html"> KREM DYNIOWA </a>
+                            </li>
+                            <li>
+                                <a href="zupy/boczniakowa.html">Z BOCZNIAKA </a>
+                            </li>
+                            <li>
+                                <a href="zupy.html">
+                                    <span class="text-smaller"
+                                        >więcej...
+                                    </span></a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="dania-glowne.html">
+                            DANIA GŁÓWNE
+                        </a>
+                        <ul>
+                            <li>
+                                <a href="dania-glowne/gesie-udka-pieczone.html">
+                                    GĘSIE UDKA pieczone
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="dania-glowne/gulasz-wieprzowy.html">
+                                    GULASZ WIEPRZOWY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="dania-glowne/krewetki-ze-szpinakiem.html"
+                                >
+                                    KREWETKI SMAŻONE
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="dania-glowne/mloda-kapusta-duszona.html"
+                                >
+                                    MŁODA KAPUSTA duszona
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="dania-glowne/warzywa-pieczone.html">
+                                    WARZYWA PIECZONE
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="dania-glowne.html"
+                                    ><span class="text-smaller"
+                                        >więcej...
+                                    </span></a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="dodatki.html">
+                            DODATKI
+                        </a>
+                        <ul>
+                            <li>
+                                <a href="dodatki/jablko-domies.html">
+                                    JABŁKO DO MIĘS duszone
+                                </a>
+                            </li>
+                            <li>
+                                <a href="dodatki/mizeria.html"> MIZERIA </a>
+                            </li>
+
+                            <li>
+                                <a href="dodatki/pasta-z-ciecierzycy.html">
+                                    PASTA Z CIECIERZYCY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="dodatki/salatka-pomidorowa.html">
+                                    SAŁATKA Z POMIDORÓW
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="dodatki/surowka-I.html"> SURÓWKA I </a>
+                            </li>
+
+                            <li>
+                                <a href="dodatki.html">
+                                    <span class="text-smaller">więcej... </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="dania-maczne.html">
+                            DANIA MĄCZNE
+                        </a>
+                        <ul>
+                            <li>
+                                <a href="dania-maczne/krokiety.html">
+                                    KROKIETY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="dania-maczne/makaron-kurczak-warzywa.html"
+                                >
+                                    MAKARON Z KURCZAKIEM i warzywami
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="dania-maczne/pierogi-jagody.html">
+                                    PIEROGI z jagodami
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="dania-maczne/tarta-cukinia.html">
+                                    TARTA WYTRAWNA farsz cukiniowy
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="dania-maczne/tarta-suszone-pomidory.html"
+                                >
+                                    TARTA WYTRAWNA farsz suszone pomidory
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="dania-maczne.html">
+                                    <span class="text-smaller">więcej... </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="desery-ciasta.html">
+                            DESERY & CIASTA
+                        </a>
+                        <ul>
+                            <li>
+                                <a
+                                    href="desery-ciasta/baba-drozdzowa-wielkanocna.html"
+                                >
+                                    BABA DROŻDŻOWA WIELKANOCNA
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="desery-ciasta/budyn-domowy.html">
+                                    BUDYŃ DOMOWY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="desery-ciasta/fondant.html">
+                                    FONDANT CZEKOLADOWY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="desery-ciasta/karpatka.html">
+                                    KARPATKA
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="desery-ciasta/tort-biszkoptowy-smietana.html"
+                                >
+                                    TORT BISZKOPTOWY śmietanowy
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="desery-ciasta.html">
+                                    <span class="text-smaller">więcej... </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="przekaski.html">
+                            PRZEKĄSKI
+                        </a>
+                        <ul>
+                            <li>
+                                <a
+                                    href="przekaski/ciasto-francuskie-grzyby.html"
+                                >
+                                    FARSZ GRZYBOWY I na cieście francuskim
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="przekaski/mini-tarty-grzybowe.html">
+                                    FARSZ GRZYBOWY II w mini tartach
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="przekaski/paluchy-ptysiowe.html">
+                                    PALUCHY PTYSIOWE
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="przekaski/salatka-jarzynowa.html">
+                                    SAŁATKA JARZYNOWA
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="przekaski/salatka-owocowa.html">
+                                    SAŁATKA OWOCOWA
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="przekaski.html">
+                                    <span class="text-smaller">więcej... </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a
+                            class="main-menu-item"
+                            href="sniadania-buleczki.html"
+                        >
+                            ŚNIADANIA & BUŁECZKI
+                        </a>
+                        <ul class="right">
+                            <li>
+                                <a
+                                    href="sniadania-buleczki/bulki-bez-drozdzy.html"
+                                >
+                                    BUŁKI BEZ DROŻDŻY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="sniadania-buleczki/drozdzowki.html">
+                                    DROŻDŻÓWKI
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="sniadania-buleczki/jagodzianki.html">
+                                    JAGODZIANKI
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="sniadania-buleczki/nalesniki-klasyczne.html"
+                                >
+                                    NALEŚNIKI KLASYCZNE
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="sniadania-buleczki/nalesniki-z-dziurami.html"
+                                >
+                                    NALEŚNICZKI Z DZIURAMI
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="sniadania-buleczki.html">
+                                    <span class="text-smaller">więcej... </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="zdrowe-dla-dzieci.html">
+                            ZDROWE <br />
+                            DLA DZIECI
+                        </a>
+                        <ul class="right">
+                            <li>
+                                <a
+                                    href="zdrowe-dla-dzieci/kasza-jaglana-z-jablkiem.html"
+                                >
+                                    KASZA JAGLANA z jabłkiem
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="zdrowe-dla-dzieci/kotleciki-na-parze.html"
+                                >
+                                    KOTLECIKI NA PARZE
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="zdrowe-dla-dzieci/krupniczek-jaglany.html"
+                                >
+                                    KRUPNICZEK JAGLANY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="zdrowe-dla-dzieci/warzywa-parowane.html"
+                                >
+                                    WARZYWA PAROWANE
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="zdrowe-dla-dzieci/zupa-buraczana.html">
+                                    ZUPA BURACZANA
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="zdrowe-dla-dzieci.html">
+                                    <span class="text-smaller">więcej... </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="slodkie-bez-cukru.html">
+                            SŁODKIE <br />
+                            BEZ CUKRU
+                        </a>
+                        <ul class="right">
+                            <li>
+                                <a
+                                    href="slodkie-bez-cukru/babeczki-z-czerwonej-fasoli.html"
+                                >
+                                    BABECZKI z czerwonej fasoli
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="slodkie-bez-cukru/biszkopciki-bez-cukru.html"
+                                >
+                                    BISZKOPCIKI bez cukru
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="slodkie-bez-cukru/ciasteczka-owsiane-bez-cukru.html"
+                                >
+                                    CIASTECZKA OWSIANE bez cukru
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="slodkie-bez-cukru/ciasto-biszkoptowe-bez-cukru.html"
+                                >
+                                    CIASTO BISZKOPTOWE z budyniem
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="slodkie-bez-cukru/tort-bez-cukru-mascarpone.html"
+                                >
+                                    TORT z kremem mascarpone
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="slodkie-bez-cukru.html">
+                                    <span class="text-smaller">więcej... </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="pierniczki.html">
+                            PIERNICZKI
+                        </a>
+                    </div>
+                </nav>
+            </header>
+
+            <section class="second-menu">
+                <a href="../index.html"> Przepisy </a> /
+                <a> <span class="item-bold">Zdrowe dla dzieci </span> </a> /
+            </section>
+
+            <main>
+                <div class="recipe-selection-wrapper">
+                    <section>
+                        <div class="recipe-selection-miniature">
+                            <a
+                                href="zdrowe-dla-dzieci/kasza-jaglana-z-jablkiem.html"
+                            >
+                                <img
+                                    src="../img/dania/zdrowe-dla-dzieci/kasza-jaglana-z-jablkiem.jpg"
+                                    alt=""
+                                />
+                            </a>
+
+                            <div class="recipe-selection-miniature-textarea">
+                                <div class="selection-miniature-title">
+                                    <h2>
+                                        <a
+                                            href="zdrowe-dla-dzieci/kasza-jaglana-z-jablkiem.html"
+                                        >
+                                            KASZ JAGLANA z jabłkiem
+                                        </a>
+                                    </h2>
+                                    <p class="text-smaller">porcji: 4</p>
+                                </div>
+
+                                <div class="selection-miniature-list">
+                                    <h4>SKŁADNIKI:</h4>
+                                    <ul>
+                                        <li>125g kaszy jaglanej</li>
+                                        <li>4 jabłka</li>
+                                        <li>2 łyżeczki cynamonu</li>
+                                    </ul>
+                                    <p class="see-more">
+                                        <a
+                                            href="zdrowe-dla-dzieci/kasza-jaglana-z-jablkiem.html"
+                                        >
+                                            więcej...
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section>
+                        <div class="recipe-selection-miniature">
+                            <a href="zdrowe-dla-dzieci/kotleciki-na-parze.html">
+                                <img
+                                    src="../img/dania/zdrowe-dla-dzieci/kotleciki-na-parze.jpg"
+                                    alt=""
+                                />
+                            </a>
+
+                            <div class="recipe-selection-miniature-textarea">
+                                <div class="selection-miniature-title">
+                                    <h2>
+                                        <a
+                                            href="zdrowe-dla-dzieci/kotleciki-na-parze.html"
+                                        >
+                                            KOTLECIKI NA PARZE
+                                        </a>
+                                    </h2>
+                                    <p class="text-smaller">
+                                        porcji: 20 mini kotlecików
+                                    </p>
+                                </div>
+
+                                <div class="selection-miniature-list">
+                                    <h4>SKŁADNIKI:</h4>
+                                    <ul>
+                                        <li>400g mięsa</li>
+                                        <li>1/2 cebuli</li>
+                                    </ul>
+                                    <p class="see-more">
+                                        <a
+                                            href="zdrowe-dla-dzieci/kotleciki-na-parze.html"
+                                        >
+                                            więcej...
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section>
+                        <div class="recipe-selection-miniature">
+                            <a href="zdrowe-dla-dzieci/krupniczek-jaglany.html">
+                                <img
+                                    src="../img/dania/zdrowe-dla-dzieci/krupniczek-jaglany.jpg"
+                                    alt=""
+                                />
+                            </a>
+
+                            <div class="recipe-selection-miniature-textarea">
+                                <div class="selection-miniature-title">
+                                    <h2>
+                                        <a
+                                            href="zdrowe-dla-dzieci/krupniczek-jaglany.html"
+                                        >
+                                            KRUPNICZEK JAGLANY
+                                        </a>
+                                    </h2>
+                                    <p class="text-smaller">porcji: 2</p>
+                                </div>
+
+                                <div class="selection-miniature-list">
+                                    <h4>SKŁADNIKI:</h4>
+                                    <ul>
+                                        <li>35g kaszy jaglanej</li>
+                                        <li>1 marchewka</li>
+                                        <li>2 ziemniaki</li>
+                                    </ul>
+                                    <p class="see-more">
+                                        <a
+                                            href="zdrowe-dla-dzieci/krupniczek-jaglany.html"
+                                        >
+                                            więcej...
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section>
+                        <div class="recipe-selection-miniature">
+                            <a
+                                href="zdrowe-dla-dzieci/delikatna-zupa-dyniowa.html"
+                            >
+                                <img
+                                    src="../img/dania/zdrowe-dla-dzieci/delikatna-zupa-dyniowa.jpg"
+                                    alt=""
+                                />
+                            </a>
+
+                            <div class="recipe-selection-miniature-textarea">
+                                <div class="selection-miniature-title">
+                                    <h2>
+                                        <a
+                                            href="zdrowe-dla-dzieci/delikatna-zupa-dyniowa.html"
+                                        >
+                                            DELIKATNA ZUPA DYNIOWA
+                                        </a>
+                                    </h2>
+                                    <p class="text-smaller">porcji: 4</p>
+                                </div>
+
+                                <div class="selection-miniature-list">
+                                    <h4>SKŁADNIKI:</h4>
+                                    <ul>
+                                        <li>1/2 dyni hokkaido</li>
+                                        <li>2 marchewki</li>
+                                    </ul>
+                                    <p class="see-more">
+                                        <a
+                                            href="zdrowe-dla-dzieci/delikatna-zupa-dyniowa/"
+                                        >
+                                            więcej...
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section>
+                        <div class="recipe-selection-miniature">
+                            <a href="zdrowe-dla-dzieci/platki-owsiane.html">
+                                <img
+                                    src="../img/dania/zdrowe-dla-dzieci/platki-owsiane.jpg"
+                                    alt=""
+                                />
+                            </a>
+
+                            <div class="recipe-selection-miniature-textarea">
+                                <div class="selection-miniature-title">
+                                    <h2>
+                                        <a
+                                            href="zdrowe-dla-dzieci/platki-owsiane.html"
+                                        >
+                                            PŁATKI OWSIANE na wodzie
+                                        </a>
+                                    </h2>
+                                    <p class="text-smaller">porcji: 5</p>
+                                </div>
+
+                                <div class="selection-miniature-list">
+                                    <h4>SKŁADNIKI:</h4>
+                                    <ul>
+                                        <li>90g płatków owsianych</li>
+                                        <li>50g rodzynek</li>
+                                    </ul>
+                                    <p class="see-more">
+                                        <a
+                                            href="zdrowe-dla-dzieci/platki-owsiane.html"
+                                        >
+                                            więcej...
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section>
+                        <div class="recipe-selection-miniature">
+                            <a href="zdrowe-dla-dzieci/warzywa-parowane.html">
+                                <img
+                                    src="../img/dania/zdrowe-dla-dzieci/warzywa-parowane.jpg"
+                                    alt=""
+                                />
+                            </a>
+
+                            <div class="recipe-selection-miniature-textarea">
+                                <div class="selection-miniature-title">
+                                    <h2>
+                                        <a
+                                            href="zdrowe-dla-dzieci/warzywa-parowane.html"
+                                        >
+                                            WARZYWA PAROWANE
+                                        </a>
+                                    </h2>
+                                    <p class="text-smaller">porcji: 4</p>
+                                </div>
+
+                                <div class="selection-miniature-list">
+                                    <h4>SKŁADNIKI:</h4>
+                                    <ul>
+                                        <li>1/2 brokuła</li>
+                                        <li>1/2 lalafiora</li>
+                                        <li>4 małe cebule</li>
+                                    </ul>
+                                    <p class="see-more">
+                                        <a
+                                            href="zdrowe-dla-dzieci/warzywa-parowane.html"
+                                        >
+                                            więcej...
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section>
+                        <div class="recipe-selection-miniature">
+                            <a href="zdrowe-dla-dzieci/zupa-buraczana.html">
+                                <img
+                                    src="../img/dania/zdrowe-dla-dzieci/zupa-buraczana.jpg"
+                                    alt=""
+                                />
+                            </a>
+
+                            <div class="recipe-selection-miniature-textarea">
+                                <div class="selection-miniature-title">
+                                    <h2>
+                                        <a
+                                            href="zdrowe-dla-dzieci/zupa-buraczana.html"
+                                        >
+                                            ZUPA BURACZANA
+                                        </a>
+                                    </h2>
+                                    <p class="text-smaller">porcji: 2</p>
+                                </div>
+
+                                <div class="selection-miniature-list">
+                                    <h4>SKŁADNIKI:</h4>
+                                    <ul>
+                                        <li>2 buraki</li>
+                                        <li>1/2 marchewki</li>
+                                        <li>1/2 pietruszki</li>
+                                    </ul>
+                                    <p class="see-more">
+                                        <a
+                                            href="zdrowe-dla-dzieci/zupa-buraczana.html"
+                                        >
+                                            więcej...
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </main>
+
+            <footer>
+                <p class="footer-item">
+                    <span class="item-bold"> KuchenneNotatki.pl </span> by EWA
+                </p>
+                <p class="footer-item">Copyright© 2023 - All Rights Reserved</p>
+                <p class="footer-item">Kopiowanie tekstów i zdjęć zabronione</p>
+            </footer>
+        </div>
+    </body>
+</html>

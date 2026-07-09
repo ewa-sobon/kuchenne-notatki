@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>KuchenneNotatki.pl - przepisy kulinarne i porady by EWA</title>
+        <meta
+            name="description"
+            content="Świąteczna klasyka. Sałatka jarzynowa mojej mamy."
+        />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap"
+            rel="stylesheet"
+        />
+
+        <link
+            rel="stylesheet"
+            href="https://www.w3schools.com/w3css/4/w3.css"
+        />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/icon?family=Material+Icons"
+        />
+
+        <link href="../../style.css" rel="stylesheet" />
+        <link rel="icon" href="../../img/favicon.ico" type="image/x-icon" />
+    </head>
+
+    <body>
+        <div class="wrapper">
+            <header>
+                <img src="../../img/nag/nag7.jpg" class="header-photo" alt="" />
+
+                <div class="contact-menu">
+                    <div class="contact-menu-item">
+                        <a href="../../about-me/o-mnie.html"> O MNIE </a>
+                    </div>
+
+                    <div class="contact-menu-item">
+                        <a href="../../contact/kontakt.html"> KONTAKT </a>
+                    </div>
+                </div>
+
+                <div class="header-logo-set">
+                    <a href="../../index.html">
+                        <img class="ewa-photo" src="../../img/ewa.png" alt="" />
+                    </a>
+                    <a href="../../index.html">
+                        <img
+                            class="logo-photo"
+                            src="../../img/logo.jpg"
+                            alt=""
+                        />
+                    </a>
+                </div>
+
+                <nav class="main-menu">
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="../zupy.html"> ZUPY </a>
+
+                        <ul>
+                            <li>
+                                <a href="../zupy/wywar.html">
+                                    WYWAR WARZYWNY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../zupy/kapusniak.html"> KAPUŚNIAK </a>
+                            </li>
+                            <li>
+                                <a href="../zupy/czosnkowa.html">
+                                    KREM CZOSNKOWA
+                                </a>
+                            </li>
+                            <li>
+                                <a href="../zupy/dyniowa.html">
+                                    KREM DYNIOWA
+                                </a>
+                            </li>
+                            <li>
+                                <a href="../zupy/boczniakowa.html"
+                                    >Z BOCZNIAKA
+                                </a>
+                            </li>
+                            <li>
+                                <a href="../zupy.html">
+                                    <span class="text-smaller"
+                                        >więcej...
+                                    </span></a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="../dania-glowne.html">
+                            DANIA GŁÓWNE
+                        </a>
+                        <ul>
+                            <li>
+                                <a
+                                    href="../dania-glowne/gesie-udka-pieczone.html"
+                                >
+                                    GĘSIE UDKA pieczone
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../dania-glowne/gulasz-wieprzowy.html">
+                                    GULASZ WIEPRZOWY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../dania-glowne/krewetki-ze-szpinakiem.html"
+                                >
+                                    KREWETKI SMAŻONE
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../dania-glowne/mloda-kapusta-duszona.html"
+                                >
+                                    MŁODA KAPUSTA duszona
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../dania-glowne/warzywa-pieczone.html">
+                                    WARZYWA PIECZONE
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../dania-glowne.html"
+                                    ><span class="text-smaller"
+                                        >więcej...
+                                    </span></a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="../dodatki.html">
+                            DODATKI
+                        </a>
+                        <ul>
+                            <li>
+                                <a href="../dodatki/jablko-domies.html">
+                                    JABŁKO DO MIĘS duszone
+                                </a>
+                            </li>
+                            <li>
+                                <a href="../dodatki/mizeria.html"> MIZERIA </a>
+                            </li>
+
+                            <li>
+                                <a href="../dodatki/pasta-z-ciecierzycy.html">
+                                    PASTA Z CIECIERZYCY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../dodatki/salatka-pomidorowa.html">
+                                    SAŁATKA Z POMIDORÓW
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../dodatki/surowka-I.html">
+                                    SURÓWKA I
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../dodatki.html">
+                                    <span class="text-smaller">więcej... </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="../dania-maczne.html">
+                            DANIA MĄCZNE
+                        </a>
+                        <ul>
+                            <li>
+                                <a href="../dania-maczne/krokiety.html">
+                                    KROKIETY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../dania-maczne/makaron-kurczak-warzywa.html"
+                                >
+                                    MAKARON Z KURCZAKIEM i warzywami
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../dania-maczne/pierogi-jagody.html">
+                                    PIEROGI z jagodami
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../dania-maczne/tarta-cukinia.html">
+                                    TARTA WYTRAWNA farsz cukiniowy
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../dania-maczne/tarta-suszone-pomidory.html"
+                                >
+                                    TARTA WYTRAWNA farsz suszone pomidory
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../dania-maczne.html">
+                                    <span class="text-smaller">więcej... </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="../desery-ciasta.html">
+                            DESERY & CIASTA
+                        </a>
+                        <ul>
+                            <li>
+                                <a
+                                    href="../desery-ciasta/baba-drozdzowa-wielkanocna.html"
+                                >
+                                    BABA DROŻDŻOWA WIELKANOCNA
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../desery-ciasta/budyn-domowy.html">
+                                    BUDYŃ DOMOWY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../desery-ciasta/fondant.html">
+                                    FONDANT CZEKOLADOWY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../desery-ciasta/karpatka.html">
+                                    KARPATKA
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../desery-ciasta/tort-biszkoptowy-smietana.html"
+                                >
+                                    TORT BISZKOPTOWY śmietanowy
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../desery-ciasta.html">
+                                    <span class="text-smaller">więcej... </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="../przekaski.html">
+                            PRZEKĄSKI
+                        </a>
+                        <ul>
+                            <li>
+                                <a
+                                    href="../przekaski/ciasto-francuskie-grzyby.html"
+                                >
+                                    FARSZ GRZYBOWY I na cieście francuskim
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../przekaski/mini-tarty-grzybowe.html">
+                                    FARSZ GRZYBOWY II w mini tartach
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../przekaski/paluchy-ptysiowe.html">
+                                    PALUCHY PTYSIOWE
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../przekaski/salatka-jarzynowa.html">
+                                    SAŁATKA JARZYNOWA
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../przekaski/salatka-owocowa.html">
+                                    SAŁATKA OWOCOWA
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../przekaski.html">
+                                    <span class="text-smaller">więcej... </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a
+                            class="main-menu-item"
+                            href="../sniadania-buleczki.html"
+                        >
+                            ŚNIADANIA & BUŁECZKI
+                        </a>
+                        <ul class="right">
+                            <li>
+                                <a
+                                    href="../sniadania-buleczki/bulki-bez-drozdzy.html"
+                                >
+                                    BUŁKI BEZ DROŻDŻY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../sniadania-buleczki/drozdzowki.html">
+                                    DROŻDŻÓWKI
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../sniadania-buleczki/jagodzianki.html"
+                                >
+                                    JAGODZIANKI
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../sniadania-buleczki/nalesniki-klasyczne.html"
+                                >
+                                    NALEŚNIKI KLASYCZNE
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../sniadania-buleczki/nalesniki-z-dziurami.html"
+                                >
+                                    NALEŚNICZKI Z DZIURAMI
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../sniadania-buleczki.html">
+                                    <span class="text-smaller">więcej... </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a
+                            class="main-menu-item"
+                            href="../zdrowe-dla-dzieci.html"
+                        >
+                            ZDROWE <br />
+                            DLA DZIECI
+                        </a>
+                        <ul class="right">
+                            <li>
+                                <a
+                                    href="../zdrowe-dla-dzieci/kasza-jaglana-z-jablkiem.html"
+                                >
+                                    KASZA JAGLANA z jabłkiem
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../zdrowe-dla-dzieci/kotleciki-na-parze.html"
+                                >
+                                    KOTLECIKI NA PARZE
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../zdrowe-dla-dzieci/krupniczek-jaglany.html"
+                                >
+                                    KRUPNICZEK JAGLANY
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../zdrowe-dla-dzieci/warzywa-parowane.html"
+                                >
+                                    WARZYWA PAROWANE
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../zdrowe-dla-dzieci/zupa-buraczana.html"
+                                >
+                                    ZUPA BURACZANA
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../zdrowe-dla-dzieci.html">
+                                    <span class="text-smaller">więcej... </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a
+                            class="main-menu-item"
+                            href="../slodkie-bez-cukru.html"
+                        >
+                            SŁODKIE <br />
+                            BEZ CUKRU
+                        </a>
+                        <ul class="right">
+                            <li>
+                                <a
+                                    href="../slodkie-bez-cukru/babeczki-z-czerwonej-fasoli.html"
+                                >
+                                    BABECZKI z czerwonej fasoli
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../slodkie-bez-cukru/biszkopciki-bez-cukru.html"
+                                >
+                                    BISZKOPCIKI bez cukru
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../slodkie-bez-cukru/ciasteczka-owsiane-bez-cukru.html"
+                                >
+                                    CIASTECZKA OWSIANE bez cukru
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../slodkie-bez-cukru/ciasto-biszkoptowe-bez-cukru.html"
+                                >
+                                    CIASTO BISZKOPTOWE z budyniem
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="../slodkie-bez-cukru/tort-bez-cukru-mascarpone.html"
+                                >
+                                    TORT z kremem mascarpone
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="../slodkie-bez-cukru.html">
+                                    <span class="text-smaller">więcej... </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <a class="main-menu-item" href="../pierniczki.html">
+                            PIERNICZKI
+                        </a>
+                    </div>
+                </nav>
+            </header>
+
+            <section class="second-menu">
+                <a href="../../index.html"> Przepisy </a> /
+                <a href="../przekaski.html"> Przekąski </a> /
+                <a> <span class="item-bold"> Sałatka jarzynowa</span> </a>
+            </section>
+
+            <main>
+                <div class="recipe-area-wrapper">
+                    <article>
+                        <div class="recipe">
+                            <div>
+                                <h1>SAŁATKA JARZYNOWA</h1>
+                                <p>porcji: ok. 1,2 litra</p>
+                            </div>
+
+                            <div class="recipe-item">
+                                <h4>SKŁADNIKI:</h4>
+                                <ul>
+                                    <li>3 ziemniaki</li>
+                                    <li>3-4 marchewki</li>
+                                    <li>4 ogórki kiszone</li>
+                                    <li>3 jajka</li>
+                                    <li>1/4 cebuli</li>
+                                    <li>1 kruche kwaśne jabłko</li>
+                                    <li>puszka groszku konserwowego (400ml)</li>
+                                    <li>majonez 170g</li>
+                                    <li>1/4 łyżeczki soli</li>
+                                    <li>1/8 łyżeczki pieprzu</li>
+                                </ul>
+                            </div>
+
+                            <div class="recipe-item">
+                                <h4>PRZYGOTOWANIE:</h4>
+                                <ul>
+                                    <li>
+                                        Ziemniaki i&nbsp;marchew ugotować
+                                        na&nbsp;parze do&nbsp;miękkości -
+                                        nieobrane. Jajka parować na&nbsp;twardo
+                                        razem z&nbsp;warzywami.
+                                    </li>
+                                    <li>
+                                        Ostudzone ziemniaki, marchew
+                                        i&nbsp;jajka obrać ze&nbsp;skórek.
+                                        Jabłko obrać i&nbsp;usunąć gniazdo.
+                                    </li>
+                                    <li>Groszek odcedzić i&nbsp;opłukać.</li>
+                                    <li>
+                                        Ziemniaki, marchew, ogórki kiszone,
+                                        jajka i&nbsp;jabłko pokroić
+                                        w&nbsp;niezbyt drobną kostkę. Cebulę
+                                        pokroić drobniej.
+                                    </li>
+                                    <li>
+                                        Wszystkie składniki umieścić
+                                        w&nbsp;dużej misce. Dodać majonez,
+                                        doprawić solą i&nbsp;pieprzem. Dokładnie
+                                        wymieszać.
+                                    </li>
+                                    <li>
+                                        Przełożyć do ładnej miski. Można
+                                        wyrównać wierzch i&nbsp;udekorować
+                                        pokrojonymi w plastry marchewką, jajkiem
+                                        oraz posiekaną natka pietruszki.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <aside>
+                        <div class="right-stripe">
+                            <img
+                                class="single-recipe-mainphoto"
+                                src="../../img/dania/przekaski/salatka-jarzynowa.jpg"
+                            />
+
+                            <div class="tips">
+                                <h4 class="right-stripe-title">PORADY</h4>
+                                <ul>
+                                    <li>
+                                        Ziemniaki, marchew, ogórki kiszone mniej
+                                        więcej w&nbsp;takiej samej ilości
+                                        objętościowej.
+                                    </li>
+                                    <li>
+                                        Sałatkę można przechowywać
+                                        w&nbsp;lodówce nie dłużej niż
+                                        2&nbsp;-&nbsp;3&nbsp;dni
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="see-also">
+                                <h4 class="right-stripe-title">
+                                    Zobacz także:
+                                </h4>
+
+                                <div class="see-also-item">
+                                    <a href="../zupy/dyniowa.html">
+                                        <div
+                                            class="see-also-image"
+                                            style="
+                                                background-image: url('../../img/dania/zupy/dyniowa.jpg');
+                                            "
+                                        >
+                                            <h3>ZUPA KREM DYNIOWA</h3>
+                                        </div>
+                                    </a>
+
+                                    <a
+                                        href="../dania-maczne/pierogi-jagody.html"
+                                    >
+                                        <div
+                                            class="see-also-image"
+                                            style="
+                                                background-image: url('../../img/dania/dania-maczne/pierogi-jagody.jpg');
+                                            "
+                                        >
+                                            <h3>PIEROGI</h3>
+                                        </div>
+                                    </a>
+
+                                    <a
+                                        href="../przekaski/paluchy-ptysiowe.html"
+                                    >
+                                        <div
+                                            class="see-also-image"
+                                            style="
+                                                background-image: url('../../img/dania/przekaski/paluchy-ptysiowe.jpg');
+                                            "
+                                        >
+                                            <h3>PALUCHY PTYSIOWE</h3>
+                                        </div>
+                                    </a>
+
+                                    <a href="../desery-ciasta/fondant.html">
+                                        <div
+                                            class="see-also-image"
+                                            style="
+                                                background-image: url('../../img/dania/desery-ciasta/fondant.jpg');
+                                            "
+                                        >
+                                            <h3>FONDANT lava cake</h3>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </main>
+
+            <div class="tales">
+                <article>
+                    <h5>KILKA ZDAŃ O PRZEPISIE</h5>
+
+                    <p>
+                        Dla tych, którzy lubią czytać historie.<br /><br />
+                        19 listopada 2023 <br /><br />
+                    </p>
+
+                    <p>
+                        W moim domu rodzinnym sałatkę jarzynową jadło&nbsp;się
+                        taką. Dokładnie taką. Próbowałam wielu sałatek
+                        jarzynowych. Szybko się zorientowałam,
+                        że&nbsp;w&nbsp;każdym domu smakuje inaczej. Ile
+                        gospodyń, tyle receptur. Próbowałam więc sałatek
+                        smakujących podobnie, jak&nbsp;też zupełnie inaczej.
+                        Z&nbsp;pewnością dodam na&nbsp;stronie również przepisy
+                        całkowicie odmienne. Jednego razu zaskoczyła mnie
+                        obecność kukurydzy, innego czerwonej fasoli
+                        czy&nbsp;pora, który nadawał bardzo wyrazisty smak.
+                    </p>
+                    <span>
+                        <img
+                            class="single-recipe-mainphoto"
+                            src="../../img/dania/przekaski/salatka-jarzynowa2.jpg"
+                        />
+                        <img
+                            class="single-recipe-mainphoto"
+                            src="../../img/dania/przekaski/salatka-jarzynowa3.jpg"
+                        />
+                        <img
+                            class="single-recipe-mainphoto"
+                            src="../../img/dania/przekaski/salatka-jarzynowa4.jpg"
+                        />
+                        <img
+                            class="single-recipe-mainphoto"
+                            src="../../img/dania/przekaski/salatka-jarzynowa5.jpg"
+                        />
+                    </span>
+
+                    <p>
+                        Wszystkie warianty sałatki jakie próbowałam smakowały
+                        mi. Niektóre nawet uznałam za&nbsp;dużo ciekawsze
+                        od&nbsp;mojego pierwowzoru. Jednak ostatecznie zawsze
+                        wracam do&nbsp;sałatki mojej mamy. To&nbsp;jest mój smak
+                        docelowy. Smak sentymentu, nostalgii i&nbsp;wspomnień,
+                        dzieciństwa i&nbsp;młodości. Sałatka ta towarzyszyła
+                        wszystkim imprezom rodzinnym i&nbsp;towarzyskim. Była
+                        na&nbsp;każdą Wielkanoc oraz&nbsp;Boże Narodzenie,
+                        chrzciny, komunie i&nbsp;imprezy imieninowe. W latach
+                        90. na&nbsp;wsi imieniny to&nbsp;było wydarzenie. Kto
+                        pamięta z&nbsp;pewnością się z&nbsp;tym zgodzi.
+                    </p>
+
+                    <span>
+                        <img
+                            class="single-recipe-mainphoto"
+                            src="../../img/dania/przekaski/salatka-jarzynowa6.jpg"
+                        />
+                        <img
+                            class="single-recipe-mainphoto"
+                            src="../../img/dania/przekaski/salatka-jarzynowa1.jpg"
+                        />
+                    </span>
+                </article>
+            </div>
+
+            <footer>
+                <p class="footer-item">
+                    <span class="item-bold"> KuchenneNotatki.pl </span> by EWA
+                </p>
+                <p class="footer-item">Copyright© 2023 - All Rights Reserved</p>
+                <p class="footer-item">Kopiowanie tekstów i zdjęć zabronione</p>
+            </footer>
+        </div>
+    </body>
+</html>
