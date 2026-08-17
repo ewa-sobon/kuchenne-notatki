@@ -55,6 +55,7 @@ a:active {
 
 a {
     text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
 }
 
 .wrapper {
@@ -830,16 +831,22 @@ header {
 }
 
 .tales {
-    width: 92%;
-    max-width: 1104px;
+    width: 100%;
+    max-width: 1200px;
     margin: 2% auto;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: space-around;
+    padding: 0px;
+}
+
+.tales article {
+    width: 100%;
 }
 
 .tales p {
+    width: 100%;
     padding: 0 6vw;
     text-align: justify;
     text-indent: 2rem;
@@ -929,12 +936,12 @@ header {
 @media screen and (max-width: 799px) {
     .recipe {
         width: 90vw;
-        max-width: 720x;
+        max-width: 720px;
     }
 
     .right-stripe {
         width: 90vw;
-        max-width: 720x;
+        max-width: 720px;
         min-width: 320px;
     }
 
@@ -949,13 +956,13 @@ header {
 
     .tips {
         width: 90vw;
-        max-width: 720x;
+        max-width: 720px;
         min-width: 320px;
     }
 
     .see-also {
         width: 90vw;
-        max-width: 720x;
+        max-width: 720px;
         min-width: 320px;
     }
 
